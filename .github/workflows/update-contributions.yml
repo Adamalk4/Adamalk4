@@ -1,0 +1,34 @@
+name: Update Contribution Graph
+
+on:
+  schedule:
+    # Run once daily at 17:15 UTC (00:15 WIB)
+    - cron: "15 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-contributions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate real green contribution calendar SVG
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_contributions.py
+
+      - name: Commit updated contribution SVG if changed
+        run: |
+          if git diff --quiet assets/contribution-grid.svg; then
+            echo "No changes to assets/contribution-grid.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-grid.svg
+          git commit -m "chore: update real contribution graph SVG"
+          git push

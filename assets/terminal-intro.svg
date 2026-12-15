@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" role="img" aria-label="Decorative terminal profile overview for Adamalk4">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="860" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080506" />
+      <stop offset="100%" stop-color="#13080b" />
+    </linearGradient>
+    <linearGradient id="termHeader" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14090c" />
+      <stop offset="100%" stop-color="#1e0b10" />
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="0.5" y="0.5" width="859" height="195" rx="8" fill="#080506" />
+  <rect x="0.5" y="0.5" width="859" height="195" rx="8" fill="url(#termBg)" stroke="#3b1219" stroke-width="1" />
+  <path d="M1 8.5C1 4.35786 4.35786 1 8.5 1H851.5C855.642 1 859 4.35786 859 8.5V32H1V8.5Z" fill="#16090d" />
+  <path d="M1 8.5C1 4.35786 4.35786 1 8.5 1H851.5C855.642 1 859 4.35786 859 8.5V32H1V8.5Z" fill="url(#termHeader)" />
+  <line x1="1" y1="32.5" x2="859" y2="32.5" stroke="#301016" stroke-width="1" />
+
+  <!-- Window Controls & Title -->
+  <g shape-rendering="crispEdges">
+    <rect x="16" y="13" width="7" height="7" fill="#c92a3e" />
+    <rect x="29" y="13" width="7" height="7" fill="#7d202d" />
+    <rect x="42" y="13" width="7" height="7" fill="#46141c" />
+  </g>
+  <text x="64" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#a8848a">
+    adam@debian: ~/profile — decorative shell
+  </text>
+
+  <!-- Decorative Terminal Lines (explicit coordinates for universal SVG renderer compatibility) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    <text x="24" y="62" fill="#e63946">adam@debian</text>
+    <text x="112" y="62" fill="#7d6468">:</text>
+    <text x="120" y="62" fill="#d4a5ac">~</text>
+    <text x="129" y="62" fill="#7d6468">$</text>
+    <text x="144" y="62" fill="#f2e6e8">cat focus.txt</text>
+    <text x="38" y="84" fill="#c7b2b5">building software, exploring GNU/Linux, crafting games &amp; web tools</text>
+
+    <text x="24" y="114" fill="#e63946">adam@debian</text>
+    <text x="112" y="114" fill="#7d6468">:</text>
+    <text x="120" y="114" fill="#d4a5ac">~</text>
+    <text x="129" y="114" fill="#7d6468">$</text>
+    <text x="144" y="114" fill="#f2e6e8">ls workshops/</text>
+    <text x="38" y="136" fill="#e88a96">godot/   blender-3d/   sveltekit/   react/   python/   rust-lab/</text>
+
+    <text x="24" y="168" fill="#e63946">adam@debian</text>
+    <text x="112" y="168" fill="#7d6468">:</text>
+    <text x="120" y="168" fill="#d4a5ac">~</text>
+    <text x="129" y="168" fill="#7d6468">$</text>
+    <text x="144" y="168" fill="#f2e6e8">echo $STATUS</text>
+    <text x="252" y="168" fill="#8f7277"># creating &amp; learning in public</text>
+    <rect x="498" y="156" width="8" height="14" fill="#e63946">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>

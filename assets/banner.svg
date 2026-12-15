@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" role="img" aria-label="ADAMALK4 — Software, Game Dev, GNU/Linux, and Creative Tooling Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070506" />
+      <stop offset="52%" stop-color="#11070a" />
+      <stop offset="100%" stop-color="#240911" />
+    </linearGradient>
+
+    <radialGradient id="crimsonAura" cx="0.83" cy="0.5" r="0.48">
+      <stop offset="0%" stop-color="#9e192f" stop-opacity="0.38" />
+      <stop offset="48%" stop-color="#5a0d1b" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#070506" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ruleGrad" x1="44" y1="124" x2="480" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e63946" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#8b1728" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#220910" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="pixelGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#ffffff" stroke-opacity="0.024" stroke-width="1" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.2" />
+    </pattern>
+  </defs>
+
+  <!-- Base Foundation (solid fallback + gradients) -->
+  <rect x="0.5" y="0.5" width="859" height="209" rx="10" fill="#080506" />
+  <rect x="0.5" y="0.5" width="859" height="209" rx="10" fill="url(#bgGrad)" />
+  <rect x="1" y="1" width="858" height="208" rx="9.5" fill="url(#crimsonAura)" />
+  <rect x="1" y="1" width="858" height="208" rx="9.5" fill="url(#pixelGrid)" />
+  <rect x="1" y="1" width="858" height="208" rx="9.5" fill="url(#scanlines)" />
+
+  <!-- Subtle Pixel Moon Silhouette (Echoing Portrait) -->
+  <g opacity="0.34">
+    <circle cx="728" cy="108" r="54" fill="#4f0d19" />
+    <circle cx="728" cy="108" r="52" fill="none" stroke="#b91c2e" stroke-opacity="0.4" stroke-width="1" />
+  </g>
+
+  <!-- Low-Contrast Stepped Pixel Blocks (Right / Accent Zone Only) -->
+  <g shape-rendering="crispEdges">
+    <rect x="652" y="42" width="8" height="8" fill="#5e1320" fill-opacity="0.55" />
+    <rect x="660" y="42" width="8" height="8" fill="#3a0c14" fill-opacity="0.55" />
+    <rect x="660" y="50" width="8" height="8" fill="#7c1828" fill-opacity="0.45" />
+    <rect x="786" y="58" width="8" height="8" fill="#6b1523" fill-opacity="0.5" />
+    <rect x="794" y="58" width="8" height="8" fill="#9e1e31" fill-opacity="0.42" />
+    <rect x="794" y="66" width="8" height="8" fill="#460e18" fill-opacity="0.5" />
+    <rect x="642" y="152" width="8" height="8" fill="#4b0f1a" fill-opacity="0.5" />
+    <rect x="650" y="160" width="8" height="8" fill="#7e1929" fill-opacity="0.4" />
+    <rect x="772" y="156" width="8" height="8" fill="#631321" fill-opacity="0.5" />
+    <rect x="780" y="156" width="8" height="8" fill="#991d30" fill-opacity="0.38" />
+    <rect x="788" y="148" width="8" height="8" fill="#420d16" fill-opacity="0.45" />
+  </g>
+
+  <!-- Outer Frame & Corner Pixel Brackets -->
+  <rect x="0.5" y="0.5" width="859" height="209" rx="10" fill="none" stroke="#47141e" stroke-width="1" />
+  <g fill="#e63946" fill-opacity="0.75" shape-rendering="crispEdges">
+    <rect x="14" y="14" width="12" height="2" />
+    <rect x="14" y="14" width="2" height="12" />
+    <rect x="834" y="14" width="12" height="2" />
+    <rect x="844" y="14" width="2" height="12" />
+    <rect x="14" y="194" width="12" height="2" />
+    <rect x="14" y="184" width="2" height="12" />
+    <rect x="834" y="194" width="12" height="2" />
+    <rect x="844" y="184" width="2" height="12" />
+  </g>
+
+  <!-- Top Terminal Metadata Line -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    <text x="44" y="46" fill="#b88d94">// PROFILE.SYS :: GITHUB.COM/ADAMALK4</text>
+    <circle cx="744" cy="42" r="3.5" fill="#2ea043">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="755" y="46" fill="#9eb8a3">ACTIVE</text>
+  </g>
+
+  <!-- Primary Identity Heading -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="46" y="108" font-size="44" font-weight="800" letter-spacing="3" fill="#4f0d19">ADAMALK4</text>
+    <text x="44" y="106" font-size="44" font-weight="800" letter-spacing="3" fill="#f5ecee">ADAMALK4</text>
+  </g>
+
+  <!-- Crimson Accent Rule -->
+  <rect x="44" y="123" width="440" height="2" fill="url(#ruleGrad)" />
+
+  <!-- Tagline & Sub-motif -->
+  <text x="44" y="149" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.2" fill="#e88a96">
+    SOFTWARE · GAME DEV · GNU/LINUX · CREATIVE TOOLING
+  </text>
+  <text x="44" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1" fill="#8f7277">
+    OBSIDIAN CRAFT · WORLDS, TOOLS &amp; SYSTEMS
+  </text>
+</svg>
