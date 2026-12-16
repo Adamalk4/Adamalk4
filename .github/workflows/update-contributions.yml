@@ -2,8 +2,8 @@ name: Update Contribution Graph
 
 on:
   schedule:
-    # Refresh four times a day so the green grid follows recent pushes closely
-    - cron: "15 */6 * * *"
+    # Refresh every two hours so the green grid follows recent pushes closely
+    - cron: "15 */2 * * *"
   push:
     paths:
       - "scripts/**"
@@ -12,6 +12,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: contribution-graph
+  cancel-in-progress: true
 
 jobs:
   render-contributions:

@@ -37,6 +37,8 @@ def fetch_contributions_html(username: str) -> str:
         headers={
             "User-Agent": "Adamalk4-Profile-Contribution-Renderer/1.0",
             "Accept": "text/html",
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache",
         },
     )
     with urllib.request.urlopen(req, timeout=20) as resp:
