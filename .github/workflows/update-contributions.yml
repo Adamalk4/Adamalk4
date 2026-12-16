@@ -2,8 +2,12 @@ name: Update Contribution Graph
 
 on:
   schedule:
-    # Run once daily at 17:15 UTC (00:15 WIB)
-    - cron: "15 17 * * *"
+    # Refresh four times a day so the green grid follows recent pushes closely
+    - cron: "15 */6 * * *"
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-contributions.yml"
   workflow_dispatch:
 
 permissions:
