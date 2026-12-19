@@ -74,12 +74,12 @@
 ### `// GITHUB METRICS`
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Adamalk4&show_icons=true&bg_color=080506&border_color=3b1219&title_color=ff4d6d&icon_color=e63946&text_color=e8dcde" height="175" alt="Adamalk4 GitHub Statistics" />
-  <img src="https://streak-stats.demolab.com?user=Adamalk4&background=080506&border=3b1219&stroke=2e1015&ring=e63946&fire=ff4d6d&currStreakNum=f5ecee&sideNums=e8dcde&currStreakLabel=ff4d6d&sideLabels=b89a9f&dates=8f7277" height="175" alt="Adamalk4 GitHub Streak Stats" />
+  <img src="assets/github-stats.svg" height="190" alt="Adamalk4 GitHub Statistics" />
+  <img src="assets/github-streak.svg" height="190" alt="Adamalk4 GitHub Streak Stats" />
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adamalk4&layout=compact&bg_color=080506&border_color=3b1219&title_color=ff4d6d&text_color=e8dcde" alt="Adamalk4 Most Used Languages" />
+  <img src="assets/top-langs.svg" alt="Adamalk4 Most Used Languages" />
 </p>
 
 <br />
@@ -96,7 +96,7 @@
 
 <br /><br />
 
-<img src="https://github.pumbas.net/api/contributions/Adamalk4?colour=e63946&bgColour=080506" width="820" alt="Adamalk4 real GitHub contribution activity line graph" />
+<img src="assets/activity-graph.svg" width="860" alt="Adamalk4 real GitHub contribution activity line graph" />
 
 <br />
 

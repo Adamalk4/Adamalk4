@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="184" viewBox="0 0 430 184" role="img" aria-label="Most Used Languages">
+  <defs>
+    <linearGradient id="langsBg" x1="0" y1="0" x2="430" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080506" />
+      <stop offset="100%" stop-color="#13080b" />
+    </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="24" y="52" width="382" height="9" rx="4.5" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="429" height="183" rx="8" fill="url(#langsBg)" stroke="#3b1219" stroke-width="1" />
+
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ff4d6d">
+    Most Used Languages
+  </text>
+
+  <g clip-path="url(#langBarClip)">
+        <rect x="24.00" y="52" width="231.21" height="9" fill="#3178c6" />
+    <rect x="255.21" y="52" width="61.54" height="9" fill="#dea584" />
+    <rect x="316.75" y="52" width="33.13" height="9" fill="#A97BFF" />
+    <rect x="349.88" y="52" width="21.65" height="9" fill="#ff3e00" />
+    <rect x="371.53" y="52" width="14.20" height="9" fill="#e34c26" />
+    <rect x="385.73" y="52" width="11.48" height="9" fill="#663399" />
+    <rect x="397.21" y="52" width="5.64" height="9" fill="#f1e05a" />
+    <rect x="402.85" y="52" width="3.15" height="9" fill="#3572A5" />
+  </g>
+
+  <g>
+        <circle cx="29" cy="80" r="4.5" fill="#3178c6" /><text x="40" y="84" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">TypeScript <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">60.23%</tspan></text>
+    <circle cx="227" cy="80" r="4.5" fill="#dea584" /><text x="238" y="84" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">Rust <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">16.03%</tspan></text>
+    <circle cx="29" cy="102" r="4.5" fill="#A97BFF" /><text x="40" y="106" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">Kotlin <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">8.63%</tspan></text>
+    <circle cx="227" cy="102" r="4.5" fill="#ff3e00" /><text x="238" y="106" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">Svelte <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">5.64%</tspan></text>
+    <circle cx="29" cy="124" r="4.5" fill="#e34c26" /><text x="40" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">HTML <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">3.70%</tspan></text>
+    <circle cx="227" cy="124" r="4.5" fill="#663399" /><text x="238" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">CSS <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">2.99%</tspan></text>
+    <circle cx="29" cy="146" r="4.5" fill="#f1e05a" /><text x="40" y="150" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">JavaScript <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1.47%</tspan></text>
+    <circle cx="227" cy="146" r="4.5" fill="#3572A5" /><text x="238" y="150" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8dcde">Python <tspan fill="#9c8085" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0.82%</tspan></text>
+  </g>
+</svg>

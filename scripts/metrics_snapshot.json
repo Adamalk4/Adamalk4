@@ -1,0 +1,18 @@
+{
+  "display_name": "Adam Alkhatiri",
+  "account_created": "2025-09-07",
+  "stars": 0,
+  "prs": 10,
+  "issues": 1,
+  "repos_total": 7,
+  "top_languages": [
+    { "name": "TypeScript", "percent": 60.23, "color": "#3178c6" },
+    { "name": "Rust", "percent": 16.03, "color": "#dea584" },
+    { "name": "Kotlin", "percent": 8.63, "color": "#A97BFF" },
+    { "name": "Svelte", "percent": 5.64, "color": "#ff3e00" },
+    { "name": "HTML", "percent": 3.70, "color": "#e34c26" },
+    { "name": "CSS", "percent": 2.99, "color": "#663399" },
+    { "name": "JavaScript", "percent": 1.47, "color": "#f1e05a" },
+    { "name": "Python", "percent": 0.82, "color": "#3572A5" }
+  ]
+}

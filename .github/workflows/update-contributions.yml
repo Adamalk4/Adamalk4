@@ -29,14 +29,14 @@ jobs:
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python3 scripts/generate_contributions.py
 
-      - name: Commit updated contribution SVG if changed
+      - name: Commit updated metric & contribution SVGs if changed
         run: |
-          if git diff --quiet assets/contribution-grid.svg; then
-            echo "No changes to assets/contribution-grid.svg"
+          if git diff --quiet assets/; then
+            echo "No changes to profile metric SVGs"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution-grid.svg
-          git commit -m "chore: update real contribution graph SVG"
+          git add assets/contribution-grid.svg assets/activity-graph.svg assets/github-streak.svg assets/github-stats.svg assets/top-langs.svg
+          git commit -m "chore: update live GitHub metrics and contribution SVGs"
           git push
